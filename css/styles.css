@@ -19,6 +19,7 @@ img { max-width: 100%; height: auto; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; padding: 0 1rem; max-width: 1200px; margin: 0 auto; }
 .logo { display: flex; align-items: center; gap: 0.5rem; font-size: 1.25rem; font-weight: 700; }
 .logo svg { width: 24px; height: 24px; color: var(--primary); }
+ .logo .logo-img { height: 30px; width: auto; display: block; }
 .nav-desktop { display: none; align-items: center; gap: 1.5rem; font-size: 0.9rem; font-weight: 500; }
 .nav-desktop a { color: var(--muted); transition: color 0.2s; }
 .nav-desktop a:hover, .nav-desktop a.active { color: var(--primary); }
